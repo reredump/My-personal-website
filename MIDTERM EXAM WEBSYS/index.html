@@ -1,0 +1,355 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>R.B.G. - Portfolio 2025</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <meta name="theme-color" content="#f6f8fa">
+</head>
+<body>
+  <canvas id="galaxy-bg"></canvas>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top text-white">
+    <div class="container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-text">RG</a>
+            </div>
+            <ul class="nav-menu d-flex gap-3 list-unstyled mb-0">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#favorites" class="nav-link">Favorites</a></li>
+                <li class="nav-item"><a href="#video" class="nav-link">Video</a></li>
+                <li class="nav-item"><a href="#school" class="nav-link">School</a></li>
+                <li class="nav-item"><a href="#schedule" class="nav-link">Schedule</a></li>
+                <li class="nav-item"><a href="#project" class="nav-link">Project</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <label for="nav-toggle" class="hamburger d-none d-md-flex">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </label>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <h1 class="hero-title"><span class="gradient-text">Regine Gella</span></h1>
+                    <p class="hero-subtitle text-white">Bachelor of Science in Information and Technology</p>
+                    <p class="hero-description text-white">Welcome To My Personal Webpage! Enjoy!</p>
+                    <div class="hero-buttons d-flex gap-2 flex-wrap">
+                        <a href="#favorites" class="btn btn-primary">View Favorites</a>
+                        <a href="#contact" class="btn btn-outline-primary">Get In Touch</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual d-flex align-items-center justify-content-center position-relative">
+                    <div class="floating-elements">
+                        <div class="floating-element element-1">✨</div>
+                        <div class="floating-element element-2">💖</div>
+                        <div class="floating-element element-3">🌟</div>
+                        <div class="floating-element element-4">🎨</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about py-5">
+            <div class="container">
+                <h2 class="section-title text-white">About</h2>
+                <div class="about-content row align-items-center gy-4">
+                    <div class="about-text col-lg-7 text-white ">
+                        <p>I am Regine Bacus Gella, Graduated at Panabo City National High School Batch 2023-2024. Now, a dedicated student currently pursuing a Bachelor of Science in Information Technology (BSIT) at ACES Polytechnic College Incorporated. I have a strong interest in technology, innovation, and digital solutions, with a passion for learning new skills that will help me grow in the field of IT.</p>
+                        <p>My academic journey is focused on building a solid foundation in programming, systems analysis, database management, and network administration. I am eager to apply my knowledge to real-world applications and continuously enhance my technical and problem-solving skills.</p>
+                        <p>Beyond academics, I am motivated, adaptable, and goal-driven, with the ability to work both independently and collaboratively. My long-term aspiration is to become a competent IT professional who contributes to technological advancements and creates impactful solutions for businesses and communities.</p>
+
+                        <div class="skills mt-4">
+                            <h3>Hobbies</h3>
+                            <div class="skill-tags d-flex flex-wrap mt-2 text-dark">
+                                <span class="skill-tag">Singing</span>
+                                <span class="skill-tag">Dancing</span>
+                                <span class="skill-tag">Editing</span>
+                                <span class="skill-tag">Baking</span>
+                                <span class="skill-tag">Interior Designer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-image col-lg-5 d-flex justify-content-center">
+                        <!-- Profile frame + improved appearance -->
+                        <div class="profile-frame shadow-sm">
+                            <img src="profile.jpg" alt="Regine Gella" class="profile-photo img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="favorites" class="portfolio py-5">
+            <div class="container">
+                <h2 class="section-title text-white">Favorites</h2>
+                <div class="portfolio-grid row gy-4">
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="image-placeholder mb-3">
+                                    <img src="bestpart.jpg" alt="Best Part" class="audio-photo img-fluid rounded">
+                                </div>
+                                <h3 class="h5">Favorite Music</h3>
+                                <p class="text-muted mb-2">Best Part by Daniel Caesar.</p>
+                                <p class="mb-2">If you are a movie then you are the Best Part. <i class="fas fa-heart text-danger"></i></p>
+
+                                <div class="audio-wrapper mt-auto">
+                                    <audio controls class="audio-player w-100" id="audio-bestpart" preload="none">
+                                        <source src="H.E.R. - Best Part (Lyrics) Ft. Daniel Caesar [75-Com9Bo_s].mp3" type="audio/mpeg">
+                                        Your browser does not support the audio element.
+                                    </audio>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="image-placeholder mb-3">
+                                    <img src="game.jpg" alt="Valorant" class="valo-photo img-fluid rounded">
+                                </div>
+                                <h3 class="h5">Favorite Game</h3>
+                                <p class="text-muted mb-2">Valorant</p>
+                                <p class="mb-0">"Search for the good in all things. If there is none to be found, then act decisively, violently."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column">
+                                <div class="image-placeholder mb-3">
+                                    <img src="tangled.jpeg" alt="Tangled" class="movie-photo img-fluid rounded">
+                                </div>
+                                <h3 class="h5">Favorite Movie</h3>
+                                <p class="text-muted mb-2">Tangled</p>
+                                <p class="mb-0">Tangled explores deeper meanings related to discovering your true self, breaking free from controlling relationships, and the power of love and courage.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="video py-5 bg-transparent">
+            <div class="container">
+                <h2 class="section-title text-white">Video</h2>
+
+                <div class="card shadow-sm">
+                    <div class="card-body p-3 p-md-4">
+                        <div class="ratio ratio-16x9">
+                            <video controls id="main-video" class="w-100" preload="metadata" poster="" >
+                                <source src="d4vd - Here With Me [Official Music Video] (1).mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <p class="mt-3 mb-0 text-muted small">Music video — use the controls to play/pause. Adjust volume with your device controls.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="school" class="school py-5">
+            <div class="container">
+                <h2 class="section-title text-white">School</h2>
+
+                <div class="portfolio-grid row gy-4">
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-3">
+                            <img src="Panabo-Central-Elementary-School (1).jpg" alt="Panabo Elementary" class="elem-photo img-fluid rounded mb-3">
+                            <h3 class="h6">Panabo Central Elementary School SPED Center</h3>
+                            <p class="text-muted mb-0">Batch 2011-2017</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-3">
+                            <img src="images.png" alt="High School" class="high-photo img-fluid rounded mb-3">
+                            <h3 class="h6">Panabo City National High School</h3>
+                            <p class="text-muted mb-0">Batch 2017-2023</p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item col-md-4">
+                        <div class="card h-100 shadow-sm text-center p-3">
+                            <img src="aces.png" alt="ACES Polytechnic" class="college-photo img-fluid rounded mb-3">
+                            <h3 class="h6">Aces Polytechnic College Incorporated</h3>
+                            <p class="text-muted mb-0">Undergraduate Batch 2024-2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="schedule py-5 bg-transparent">
+            <div class="container">
+                <h2 class="section-title text-white">Schedule</h2>
+
+                <!-- School schedule table (editable by you) -->
+                <div class="card shadow-sm">
+                    <div class="card-body p-3 p-md-4">
+                        <div class="table-responsive">
+                            <table class="table table-striped table-bordered align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Time</th>
+                                        <th>Wednesday</th>
+                                        <th>Thursday</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>10:00 AM - 12:00 PM</td>
+                                        <td>Web System and Technology 1</td>
+                                        <td>Web System and Technology 1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>12:00 PM</td>
+                                        <td colspan="5" class="text-center">Lunch Break</td>
+                                    </tr>
+                                    <tr>
+                                        <td>1:00 PM - 3:00 PM</td>
+                                        <td>Am Eng 3 (Advanced)</td>
+                                        <td>Am Eng 3 (Advanced)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3:00 PM - 5:00 PM</td>
+                                        <td>Intro to HCI</td>
+                                        <td>Intro to HCI</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5:30 PM - 7:30 PM</td>
+                                        <td>DSA</td>
+                                        <td>DSA</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <small class="text-muted">You can easily edit the table rows/columns to match your real schedule.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="project" class="project py-5">
+            <div class="container">
+                <h2 class="section-title text-white">Project</h2>
+
+                <div class="portfolio-grid row">
+                    <div class="portfolio-item col-md-6">
+                        <div class="card h-100 shadow-sm d-flex align-items-center justify-content-center p-4">
+                            <div class="project-placeholder w-100 text-center">
+                                <!-- Empty placeholder for an image or embed you will add later -->
+                                <div class="placeholder-box mx-auto mb-3">
+                                    <i class="fas fa-image fa-3x"></i>
+                                </div>
+                                <p class="mb-0 text-muted">Project screenshot placeholder — replace with your image or link.</p>
+                                <div class="mt-3">
+                                    <a href="#" class="btn btn-outline-secondary btn-sm disabled" tabindex="-1" aria-disabled="true">Add image</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item col-md-6">
+                        <div class="card h-100 shadow-sm p-3">
+                            <div class="image-placeholders mb-3">
+                                <a href="D:/ONE%20DRIVE/OneDrive/Desktop/activity%202%20mid/index.html" target="_blank">
+                                    <img src="screenshot.png" alt="My Photo" width="300" height="200" class="img-fluid rounded">
+                                </a>
+                            </div>
+                            <h3 class="h6">Chatgpt Project</h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact py-5 bg-transparent">
+            <div class="container">
+                <h2 class="section-title text-white">Get In Touch</h2>
+
+                <div class="contact-content row gy-4">
+                    <div class="contact-info col-md-5 text-white">
+                        <h3>Let's talk More!</h3>
+                        <p>Feel free to send feedbacks about on my Personal Webpage.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item d-flex align-items-center gap-2 mb-2">
+                                <i class="fas fa-envelope"></i>
+                                <span>rreginegella@gmail.com</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center gap-2 mb-2">
+                                <i class="fas fa-phone"></i>
+                                <span>09063314054</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center gap-2 mb-2">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Carmen, Davao del Norted</span>
+                            </div>
+
+                            <div class="map-embed mt-3">
+                                <iframe
+                                   src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d989.3099294101938!2d125.6919051211835!3d7.326950495159121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sph!4v1756139155787!5m2!1sen!2sph"
+                                   width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <form class="contact-form col-md-7">
+                        <div class="form-group mb-3">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required class="form-control">
+                        </div>
+                        <div class="form-group mb-3">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required class="form-control">
+                        </div>
+                        <div class="form-group mb-3">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer py-3 bg-dark text-white">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <p class="mb-0">&copy; 2025 Regine Gella. All rights reserved.</p>
+            <div class="social-links d-flex gap-2">
+                <a href="https://www.facebook.com/regine.gella.988" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                <a href="https://discord.com/channels/@me" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-discord"></i></a>
+                <a href="https://www.instagram.com/wussup_riri3" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
